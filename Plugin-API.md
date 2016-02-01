@@ -22,6 +22,6 @@ public function onJoin(PlayerJoinEvent $event){
 
 $event->getPlayer->sendMessage("Welcome to my server");
 }
-}```
-
+}
+```
 If you need more help remember that you can always ask on the Forums.
