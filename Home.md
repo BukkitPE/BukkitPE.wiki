@@ -2,6 +2,6 @@
 ### **Welcome to the BukkitPE Wiki.**
 If you don't find what you're looking for, try the Documentation
 
-Looking to extend BukkitPE? Learn the API HERE!
+_**Looking to extend BukkitPE? Learn the API**_ !
 
 Check out the sidebar navigation menu to find the information you're looking for.
