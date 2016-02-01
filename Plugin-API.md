@@ -35,4 +35,5 @@ api: 1.0.0
 Folder format should look like this
 ![](https://i.gyazo.com/9579d9f51c42b615b1f9158de64f17fe.png)
 
+Now load that plugin, make sure you have BukkitPE DevTools installed, Download it [Here](https://github.com/BukkitPE/DevTools/)
 If you need more help remember that you can always ask on the Forums.
