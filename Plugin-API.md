@@ -2,8 +2,7 @@ BukkitPE can be extended, plain BukkitPE isn't that fun. That's why you need plu
 
 You would need to learn PHP, before starting learning BukkitPE API
 
-Simple plugin to send message to player on join.
-
+Example of a Simple plugin to send message to player on Join!
 ```<?php
 
 namespace JoinMessage;
@@ -23,5 +22,14 @@ public function onJoin(PlayerJoinEvent $event){
 $event->getPlayer->sendMessage("Welcome to my server");
 }
 }
+```
+### Plugin.yml should look like this:
+
+```name: JoinMessage
+author: IDK
+description: Sends a message when player joins
+main: JoinMessage\Main
+version: 1..0.0
+api: 1.0.0
 ```
 If you need more help remember that you can always ask on the Forums.
