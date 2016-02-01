@@ -24,8 +24,8 @@ $event->getPlayer->sendMessage("Welcome to my server");
 }
 ```
 ### Plugin.yml should look like this:
-
-```name: JoinMessage
+```
+name: JoinMessage
 author: IDK
 description: Sends a message when player joins
 main: JoinMessage\Main
