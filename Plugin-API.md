@@ -25,11 +25,14 @@ $event->getPlayer->sendMessage("Welcome to my server");
 ```
 ### Plugin.yml should look like this:
 ```
-name: JoinMessage
-author: IDK
-description: Sends a message when player joins
-main: JoinMessage\Main
+name: SamplePlugin
+author: AndreTheGamer
+description: Sends message to player
+main: SamplePlugin\Main
 version: 1..0.0
 api: 1.0.0
 ```
+Folder format should look like this
+![](https://i.gyazo.com/9579d9f51c42b615b1f9158de64f17fe.png)
+
 If you need more help remember that you can always ask on the Forums.
