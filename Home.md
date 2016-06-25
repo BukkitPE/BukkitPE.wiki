@@ -5,3 +5,5 @@ If you don't find what you're looking for, try the Documentation
 _**Looking to extend BukkitPE? Read the Plugin-Tutorial [Here](https://github.com/BukkitPE/BukkitPE/wiki/Plugin-Tutorial)**_
 
 Check out the sidebar navigation menu to find the information you're looking for.
+
+## Please note that BukkitPE now uses java not php so the wikia and example plugins need updating.
